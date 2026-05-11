@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Taison</title>
+  <meta name="theme-color" content="#1F1A12" />
+  <meta name="referrer" content="no-referrer" />
+  <meta property="og:title" content="Taison" />
+  <meta property="og:description" content="The Taison app — a polished Mihon-derived manga reader." />
+  <meta property="og:image" content="/public/featureGraphic.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="/public/iconCropped.png" />
+  <link rel="apple-touch-icon" href="/public/iconCropped.png" />
+  <link rel="stylesheet" href="/public/site.css" />
+  <style>
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.4rem, 4.5vw, 1.8rem);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--on-surface);
+    }
+    h1 .accent { color: var(--primary); }
+    p.lede {
+      margin: 0 0 22px;
+      color: var(--on-surface-quiet);
+      font-size: 0.97rem;
+      line-height: 1.55;
+    }
+    p.lede a {
+      color: var(--on-surface);
+      text-decoration: underline;
+      text-decoration-color: var(--surface-variant);
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="bg" src="/public/featureGraphic.png" alt="" aria-hidden="true" />
+    <img class="logo" src="/public/iconCropped.png" alt="Taison" />
+  </header>
+
+  <main>
+    <section class="card">
+      <p class="eyebrow">Taison</p>
+      <h1>A warmer manga reader<span class="accent">.</span></h1>
+      <p class="lede">
+        Taison is a fork of <a href="https://mihon.app" rel="noopener">Mihon</a> — the open-source Android manga reader. It keeps pace with upstream while adding polished quality-of-life upgrades, in a warm, distinct palette.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Gent8/Taison/releases/latest" rel="noopener">Get Taison</a>
+        <a class="btn secondary" href="https://github.com/Gent8/Taison" rel="noopener">View on GitHub</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
